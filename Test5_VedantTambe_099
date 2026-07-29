@@ -1,0 +1,120 @@
+------------------------ Test-5 -----------------------------------
+
+Q.1]
+------->
+
+
+import java.util.*;
+
+public class Test5_Q1 {
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        String[] arr = {"car", "truck"};
+        System.out.println("Enter a paragraph: ");
+        String paragraph = sc.nextLine();
+        paragraph = paragraph.toLowerCase();
+        String[] words = paragraph.split(" ");
+        int carCount = 0;
+        int truckCount = 0;
+
+        for (String word : words) {
+            if (word.equals(arr[0])) {
+                carCount++;
+            } else if (word.equals(arr[1])) {
+                truckCount++;
+            }
+        }
+
+        System.out.println(arr[0] + " occurred " + carCount + " times.");
+        System.out.println(arr[1] + " occurred " + truckCount + " times.");
+        sc.close();
+    }
+}
+
+
+
+
+
+Q.2]
+------->
+
+
+import java.util.*;
+
+public class Test5_Q2 {
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a sentence: ");
+        String sentence = sc.nextLine();
+        System.out.println("Enter a word to count: ");
+        String word = sc.nextLine();
+        String[] words = sentence.split(" ");
+        int count = 0;
+        for (String w : words) {
+            if (w.equals(word)) {
+                count++;
+            }
+        }
+        System.out.println(word + " occurred " + count + " times.");
+        sc.close();
+    }
+}
+
+
+
+
+
+Q.3]
+------>
+
+
+import java.util.*;
+
+public class Test5_Q3 {
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a name: ");
+        String name = sc.nextLine();
+        char[] arr = name.toCharArray();
+        int len = arr.length;
+
+        for (int i = 0; i < len / 2; i++) {
+
+            if (arr[i] != arr[len - i - 1]) {
+                System.out.println("The name is not a Palindrome");
+                return;
+            }
+        }
+        System.out.println("The name is a Palindrome");
+        sc.close();
+
+    }
+}
+
+
+
+
+
+Q.4]
+------>
+
+//
+
+import java.util.*;
+
+public class Test5_Q4 {
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a Sentence: ");
+        String sentence = sc.nextLine();
+        String[] words = sentence.split(" ");
+        int len = words.length;
+        System.out.println("Number of words in the sentence: " + len);
+        sc.close();
+    }
+}
+
